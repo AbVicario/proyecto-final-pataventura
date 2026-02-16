@@ -1,0 +1,12 @@
+[submodule "wpf"]
+	path = wpf
+	url = https://github.com/AbVicario/proyecto-final-pataventura-wpf.git
+[submodule "android"]
+	path = android
+	url = https://github.com/AbVicario/proyecto-final-pataventura-android.git
+[submodule "apirest"]
+	path = apirest
+	url = https://github.com/AbVicario/proyecto-final-pataventura-apirest.git
+[submodule "db"]
+	path = db
+	url = https://github.com/AbVicario/proyecto-final-pataventura-db.git
